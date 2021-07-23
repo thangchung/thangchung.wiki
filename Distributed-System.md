@@ -1,0 +1,4 @@
+- Attributes:
+  - The computers operate concurrently
+  - The computers fail concurrently
+  - The computers does not share a global clock
